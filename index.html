@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>قطاع الشادو الاستخباراتي</title>
+<meta name="claude:search" content="موقع تمثيلي لقطاع استخباراتي داخل لعبة قراند بتصميم أسود وبنفسجي. فيه قائمة أعضاء القطاع ومراتبهم، وأقسام لأرشيف القضايا والعصابات والمعدات والمواقع والمشاريع المشبوهة يمكن إضافة سجلات إليها، وسبورة رسم للشرح أثناء المداهمات.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap">
+<style>
+:root{--bg:#07060b;--card:#120e1c;--line:#2b1f45;--pur:#8b3dff;--pur2:#b57cff;--ink:#efe9ff;--mut:#9a8fb8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',Tahoma,sans-serif;line-height:1.7;min-height:100vh}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(139,61,255,.05) 0 1px,transparent 1px 4px);z-index:40}
+header{text-align:center;padding:30px 16px 14px;background:radial-gradient(ellipse at 50% 0,rgba(139,61,255,.35),transparent 70%)}
+.cls{display:inline-block;border:2px solid #ff3b5c;color:#ff3b5c;padding:0 12px;font-weight:900;font-size:13px;transform:rotate(-3deg);letter-spacing:1px}
+h1{margin:10px 0 0;font-size:clamp(34px,9vw,68px);font-weight:900;color:#fff;text-shadow:0 0 12px var(--pur),0 0 34px var(--pur);line-height:1.2}
+.sub{color:var(--pur2);margin:4px 0 0;letter-spacing:3px;font-weight:700}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:31;background:rgba(7,6,11,.95);border-bottom:1px solid var(--line);display:flex;gap:6px;padding:8px 10px;overflow-x:auto}
+nav a{flex:none;color:var(--mut);text-decoration:none;font-weight:700;padding:7px 14px;border-radius:10px;border:1px solid transparent;white-space:nowrap}
+nav a.on{color:#fff;background:linear-gradient(135deg,#6d28d9,#8b3dff);box-shadow:0 0 14px rgba(139,61,255,.6)}
+main{max-width:980px;margin:auto;padding:22px 14px 50px}
+.panel{display:none}.panel.on{display:block;animation:in .35s}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+h2{margin:0 0 4px;font-size:clamp(24px,5vw,34px);color:#fff}
+h2 span{color:var(--pur2)}
+.lead{color:var(--mut);margin:0 0 16px}
+.tier{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.mem{flex:1 1 220px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;align-items:center;gap:14px}
+.mem.t1{flex-basis:100%;border-color:var(--pur);box-shadow:0 0 22px rgba(139,61,255,.4)}
+.av{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#4c1d95,#8b3dff);display:grid;place-items:center;font-size:24px;font-weight:900;flex:none}
+.rk{font-size:13px;color:var(--pur2);font-weight:700}
+.nm{font-size:20px;font-weight:800}
+.t1 .nm{font-size:26px}
+h3.sec{margin:20px 0 10px;color:var(--pur2);font-size:18px;border-right:4px solid var(--pur);padding-right:10px}
+.form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:14px}
+.form label{font-size:13px;color:var(--mut);display:block}
+input,select,textarea,.btn{font-family:inherit;font-size:16px;background:#0b0813;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 11px;width:100%}
+textarea{min-height:70px;resize:vertical}
+.btn{width:auto;cursor:pointer;font-weight:800;background:linear-gradient(135deg,#6d28d9,#8b3dff);border:0;color:#fff;padding:10px 20px}
+.btn.g{background:#1b142b;border:1px solid var(--line);color:var(--ink)}
+.full{grid-column:1/-1}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;animation:in .3s}
+.card h4{margin:0 0 6px;font-size:19px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.row{font-size:15px;color:var(--mut)}.row b{color:var(--ink)}
+.bd{font-size:12px;padding:1px 10px;border-radius:99px;font-weight:800;color:#fff;white-space:nowrap}
+.b0{background:#d6244a}.b1{background:#d98a0b}.b2{background:#1b9b5a}.b3{background:#555}
+.del{margin-top:8px;background:none;border:1px solid #4a2342;color:#ff7b95;border-radius:8px;padding:3px 12px;font-family:inherit;cursor:pointer}
+.empty{color:var(--mut);text-align:center;padding:26px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.cl{width:34px;height:34px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.cl.on{border-color:#fff}
+#wb{width:100%;height:62vh;min-height:320px;border:2px solid var(--pur);border-radius:14px;touch-action:none;display:block;background-color:#0a0812;background-image:linear-gradient(rgba(139,61,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(139,61,255,.14) 1px,transparent 1px);background-size:32px 32px;box-shadow:0 0 20px rgba(139,61,255,.3)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:16px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><span class="cls">سري للغاية</span><h1>قطاع الشادو</h1><p class="sub">SHADOW • القطاع الاستخباراتي</p></header>
+<nav id="nav"></nav>
+<main>
+<section class="panel" id="p-members">
+<h2>أعضاء <span>القطاع</span></h2><p class="lead">الهيكل الإداري لقطاع الشادو</p>
+<div id="tiers"></div>
+<h3 class="sec">الأفراد</h3><div class="tier" id="men"></div>
+</section>
+<section class="panel" id="p-board">
+<h2>سبورة <span>المداهمات</span></h2><p class="lead">يرسم القائد الخطة ويشرحها للفريق قبل التحرك.</p>
+<div class="tools" id="tools">
+<button class="cl on" data-c="#b57cff" style="background:#b57cff" aria-label="بنفسجي"></button>
+<button class="cl" data-c="#ffffff" style="background:#fff" aria-label="أبيض"></button>
+<button class="cl" data-c="#ff3b5c" style="background:#ff3b5c" aria-label="أحمر"></button>
+<button class="cl" data-c="#3ddc84" style="background:#3ddc84" aria-label="أخضر"></button>
+<button class="cl" data-c="#ffc23d" style="background:#ffc23d" aria-label="أصفر"></button>
+<input type="range" id="sz" min="2" max="14" value="4" style="width:110px" aria-label="سماكة">
+<button class="btn g" id="er">🧽 ممحاة</button><button class="btn g" id="un">↩️ تراجع</button><button class="btn g" id="clr">🗑️ مسح</button>
+</div>
+<canvas id="wb"></canvas>
+</section>
+</main>
+<footer>موقع تمثيلي (RP) داخل لعبة قراند • قطاع الشادو</footer>
+<script>
+const $=s=>document.querySelector(s);
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+const load=k=>{try{return JSON.parse(localStorage.getItem('sh_'+k))}catch(e){return null}};
+const save=(k,v)=>{try{localStorage.setItem('sh_'+k,JSON.stringify(v))}catch(e){}};
+const T=(k,l)=>[k,l,'t'],A=(k,l)=>[k,l,'a'],S=(k,l,o)=>[k,l,'s',o];
+const SEC=[
+{id:'archive',t:'أرشيف القضايا',ic:'🗂️',d:'ملفات المجرمين والقضايا',f:[T('name','اسم المجرم'),T('crime','الجريمة'),S('stat','الحالة',['مطلوب','تحت المراقبة','مقبوض','مغلقة']),A('note','تفاصيل القضية')],s:{name:'[مثال: اسم المجرم]',crime:'سرقة متجر',stat:'مطلوب',note:'هذا سجل تجريبي، احذفه وأضف قضاياك.'}},
+{id:'gangs',t:'العصابات',ic:'🐺',d:'العصابات المرصودة وزعماؤها',f:[T('name','اسم العصابة'),T('boss','الزعيم'),S('risk','الخطورة',['عالي','متوسط','منخفض']),A('note','ملاحظات')],s:{name:'[مثال: اسم العصابة]',boss:'[الزعيم]',risk:'عالي',note:'سجل تجريبي.'}},
+{id:'gear',t:'المعدات الإجرامية',ic:'🧰',d:'الأسلحة والمركبات والأدوات المرصودة',f:[T('name','اسم المعدة'),S('type','النوع',['سلاح','مركبة','أدوات','اتصالات']),T('owner','تابعة لمن'),A('note','ملاحظات')],s:{name:'[مثال: معدة]',type:'سلاح',owner:'[العصابة]',note:'سجل تجريبي.'}},
+{id:'spots',t:'المواقع',ic:'📍',d:'أوكار ومواقع العصابات والمجرمين',f:[T('name','اسم الموقع'),T('area','المنطقة'),S('thr','التهديد',['عالي','متوسط','منخفض']),A('note','ملاحظات')],s:{name:'[مثال: موقع]',area:'[المنطقة]',thr:'متوسط',note:'سجل تجريبي.'}},
+{id:'projects',t:'المشاريع المشبوهة',ic:'🕵️',d:'أنشطة ومشاريع تحت الرصد',f:[T('name','اسم المشروع'),T('who','المشتبه بهم'),S('st','الحالة',['تحقيق','قيد الرصد','مغلق']),A('note','التفاصيل')],s:{name:'[مثال: مشروع]',who:'[المشتبه بهم]',st:'قيد الرصد',note:'سجل تجريبي.'}}
+];
+const nav=$('#nav'),main=document.querySelector('main');
+const tabs=[['members','👥 القطاع'],...SEC.map(s=>[s.id,s.ic+' '+s.t]),['board','🧑‍🏫 السبورة']];
+tabs.forEach(([id,l])=>{const a=el('a',null,l);a.href='#'+id;a.dataset.id=id;nav.appendChild(a)});
+// members
+const tiers=[['رئيس القطاع','ستيف روجرز','t1'],['المشرف العام','عقاب المخلوط',''],['المؤسس','[اسم المؤسس]','']];
+const tr=$('#tiers');let row=null;
+tiers.forEach(([r,n,c],i)=>{if(i<2||!row){row=el('div','tier');tr.appendChild(row)}const m=el('div','mem '+c);m.appendChild(el('div','av',n.replace('[','').charAt(0)));const w=el('div');w.appendChild(el('div','rk',r));w.appendChild(el('div','nm',n));m.appendChild(w);row.appendChild(m)});
+tr.children[1]&&null;
+['سيف الانصاري','بيتا','جابر','عبدالله الوليد','محمد السودري','سايكو دام','حسام الحديدي'].forEach(n=>{const m=el('div','mem');m.appendChild(el('div','av',n.charAt(0)));const w=el('div');w.appendChild(el('div','rk','فرد'));w.appendChild(el('div','nm',n));m.appendChild(w);$('#men').appendChild(m)});
+// data sections
+SEC.forEach(sec=>{
+  const p=el('section','panel');p.id='p-'+sec.id;
+  const h=el('h2');h.textContent=sec.ic+' '+sec.t;p.appendChild(h);p.appendChild(el('p','lead',sec.d));
+  let data=load(sec.id);if(!data)data=[Object.assign({id:1},sec.s)];
+  const form=el('div','form');const ins={};
+  sec.f.forEach(([k,l,ty,o])=>{
+    const w=el('div',ty==='a'?'full':'');w.appendChild(el('label',null,l));
+    let i;if(ty==='s'){i=el('select');o.forEach(v=>{const op=el('option',null,v);op.value=v;i.appendChild(op)})}else if(ty==='a')i=el('textarea');else{i=el('input');i.type='text'}
+    ins[k]=i;w.appendChild(i);form.appendChild(w);
+  });
+  const add=el('button','btn','➕ إضافة سجل');const aw=el('div','full');aw.appendChild(add);form.appendChild(aw);p.appendChild(form);
+  const q=el('input');q.type='search';q.placeholder='🔎 بحث في السجلات...';p.appendChild(q);
+  const list=el('div','list');p.appendChild(list);
+  const sk=sec.f.find(f=>f[2]==='s');
+  function render(){
+    list.innerHTML='';const term=q.value.trim();
+    const rows=data.filter(d=>!term||Object.values(d).join(' ').includes(term));
+    if(!rows.length){const e=el('div','empty','لا توجد سجلات');e.style.gridColumn='1/-1';list.appendChild(e);return}
+    rows.forEach(d=>{
+      const c=el('div','card');const hh=el('h4');hh.appendChild(el('span',null,d[sec.f[0][0]]||'—'));
+      if(sk){const b=el('span','bd b'+Math.min(3,sk[3].indexOf(d[sk[0]])),d[sk[0]]);hh.appendChild(b)}
+      c.appendChild(hh);
+      sec.f.slice(1).forEach(([k,l,ty])=>{if(ty==='s'||!d[k])return;const r=el('div','row');r.appendChild(el('b',null,l+': '));r.appendChild(document.createTextNode(d[k]));c.appendChild(r)});
+      const del=el('button','del','🗑️ حذف');let armed=false;
+      del.onclick=()=>{if(!armed){armed=true;del.textContent='اضغط للتأكيد';setTimeout(()=>{armed=false;del.textContent='🗑️ حذف'},2500);return}
+        data=data.filter(x=>x.id!==d.id);save(sec.id,data);render()};
+      c.appendChild(del);list.appendChild(c);
+    });
+  }
+  add.onclick=()=>{
+    const o={id:Date.now()};sec.f.forEach(([k])=>o[k]=ins[k].value.trim());
+    if(!o[sec.f[0][0]]){ins[sec.f[0][0]].focus();return}
+    data.unshift(o);save(sec.id,data);sec.f.forEach(([k,,ty])=>{if(ty!=='s')ins[k].value=''});render();
+  };
+  q.oninput=render;render();main.insertBefore(p,$('#p-board'));
+});
+// whiteboard
+let wbOn=false;
+function initWB(){
+  if(wbOn)return;wbOn=true;
+  const c=$('#wb'),x=c.getContext('2d'),d=window.devicePixelRatio||1,r=c.getBoundingClientRect();
+  c.width=r.width*d;c.height=r.height*d;x.scale(d,d);x.lineCap='round';x.lineJoin='round';
+  let col='#b57cff',er=false,on=false;const st=[];
+  const pos=e=>{const b=c.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]};
+  const seg=()=>{x.globalCompositeOperation=er?'destination-out':'source-over';x.strokeStyle=col;x.lineWidth=(+$('#sz').value)*(er?4:1);x.stroke()};
+  const snap=()=>{st.push(x.getImageData(0,0,c.width,c.height));if(st.length>20)st.shift()};
+  c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);snap();on=true;const[a,b]=pos(e);x.beginPath();x.moveTo(a,b);x.lineTo(a+.01,b);seg();x.beginPath();x.moveTo(a,b)};
+  c.onpointermove=e=>{if(!on)return;const[a,b]=pos(e);x.lineTo(a,b);seg();x.beginPath();x.moveTo(a,b)};
+  c.onpointerup=c.onpointercancel=()=>{on=false};
+  document.querySelectorAll('.cl').forEach(b=>b.onclick=()=>{document.querySelectorAll('.cl').forEach(z=>z.classList.remove('on'));b.classList.add('on');col=b.dataset.c;er=false;$('#er').textContent='🧽 ممحاة'});
+  $('#er').onclick=e=>{er=!er;e.target.textContent=er?'✏️ قلم':'🧽 ممحاة'};
+  $('#un').onclick=()=>{if(st.length)x.putImageData(st.pop(),0,0)};
+  $('#clr').onclick=()=>{snap();x.clearRect(0,0,r.width,r.height)};
+}
+function show(){
+  let id=location.hash.slice(1);if(!tabs.some(t=>t[0]===id))id='members';
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+id));
+  nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.id===id));
+  if(id==='board')setTimeout(initWB,40);
+  window.scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
